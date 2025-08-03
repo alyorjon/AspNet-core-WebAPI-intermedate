@@ -1,0 +1,9 @@
+@URL=http://localhost:5096/api/
+
+### Say-hello checking
+GET {{URL}}say-hello
+
+###  singleton service controller checking
+GET  {{URL}}Counter/singleton-service
+###  scopped service controller checking
+GET  {{URL}}Counter/scopped-service

@@ -1,0 +1,6 @@
+@NoldanRestAPi_HostAddress = http://localhost:5096
+
+GET {{NoldanRestAPi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
